@@ -53,7 +53,18 @@ const Footer = () => {
 
             </div>
             <hr />
-            <p>© {new Date().getFullYear()} Amy Fox. All rights reserved. | www.creatorsblueprint.io</p>
+            <p>
+                © {new Date().getFullYear()} Amy Fox. All rights reserved.{' '}
+                <span aria-hidden="true" style={{ opacity: 0.45, margin: '0 0.3rem' }}>·</span>{' '}
+                <a
+                    href="https://daydream.ae"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: 'inherit', textDecoration: 'none', opacity: 0.72 }}
+                >
+                    Built by Daydream
+                </a>
+            </p>
 
 
 
